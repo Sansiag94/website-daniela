@@ -631,6 +631,45 @@ h3 {
   color: var(--forest-deep);
 }
 
+.size-pricing {
+  margin: 1.35rem 0 1.5rem;
+  padding: 1rem;
+  border-radius: 22px;
+  background: rgba(255, 255, 255, 0.78);
+  border: 1px solid rgba(19, 49, 39, 0.08);
+}
+
+.size-pricing h3 {
+  margin: 0 0 0.9rem;
+  font-size: 1.4rem;
+  color: var(--forest-deep);
+}
+
+.size-pricing-list {
+  display: grid;
+  gap: 0.75rem;
+}
+
+.size-pricing-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 0.9rem 1rem;
+  border-radius: 16px;
+  background: rgba(243, 236, 223, 0.72);
+  color: var(--text);
+}
+
+.size-pricing-item span {
+  color: var(--muted);
+}
+
+.size-pricing-item strong {
+  color: var(--forest-deep);
+  white-space: nowrap;
+}
+
 .text-link {
   display: inline-flex;
   margin-top: 0.85rem;
